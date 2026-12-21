@@ -14,7 +14,7 @@ name = "latex_math_pdf"
 [dependencies]
 latex-math-core.workspace = true
 ttf-parser.workspace = true
-pdf-writer = "0.15"
+pdf-writer = "0.16"
 subsetter = { version = "0.2", default-features = false }
 
 [dev-dependencies]
